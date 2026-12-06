@@ -1,0 +1,11 @@
+name = "moment-compression"
+defaultTargets = ["MomentCompression"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "MomentCompression"
+globs = ["MomentCompression", "Adam", "Endpoint", "Sparse", "Sharpness"]
